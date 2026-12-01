@@ -85,6 +85,8 @@ Found a bug or have an idea? [Open an issue](https://github.com/Thelaw247/Pen-Re
 
 Pen Reader is free to download and use. This repository holds the releases only; the source code is kept private.
 
+Designed, directed and built by De Wet Luus, using AI-assisted development tools.
+
 Fonts: Lexend and Atkinson Hyperlegible Next, both under the SIL Open Font License.
 
 Pen Reader is an independent project. It is not affiliated with or endorsed by ElevenLabs or PenPower. Using it requires your own ElevenLabs account and is subject to their terms.
