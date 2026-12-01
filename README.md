@@ -88,3 +88,5 @@ Pen Reader is free to download and use. This repository holds the releases only;
 Fonts: Lexend and Atkinson Hyperlegible Next, both under the SIL Open Font License.
 
 Pen Reader is an independent project. It is not affiliated with or endorsed by ElevenLabs or PenPower. Using it requires your own ElevenLabs account and is subject to their terms.
+
+**P.S.** "This one is for you, brother. Your tools should feel like a superpower, not a pain point." *De Wet*
